@@ -1,0 +1,10 @@
+# One training at a time, in this order. Format:   name | command      (run by cmd.exe from D:\RL agent, see train_queue.py)
+# The queue marks a job "# done" or "# failed" when it ends; you can edit the waiting lines while the queue runs.
+# Budgets: Mario and Contra stop at the first stage clear, or after 1,000,000 more steps - raise --steps to keep going.
+# done 2026-12-09 14:21 | mario_ppo | stage 1-1 cleared in mario\gifs\cleared_steps_925500.gif (model models\ppo_mario_cleared.zip); stopped by hand at ~940k steps. To train it more: resume with --resume latest
+# done 2026-12-09 15:00 | contra_ppo | reached the stage-1 final (boss fortress, xscroll 3072) in contra\contra_stage_1_FINAL_REACHED_at_step_1757036.gif; stopped by hand at ~1.78M steps. To train more: resume with --resume latest --resume-from models_dp --save-dir models_dp
+# done 2026-12-09 15:54 | sf2_ppo | .venv\Scripts\python.exe -u -W ignore streetfighter\train.py --algo ppo --envs 4 --resume latest --steps 425000 --threads 6 >> streetfighter\train_ppo.log 2>> streetfighter\train_ppo.log.err
+# done 2026-12-10 11:43 | sf2_dqn | .venv\Scripts\python.exe -u -W ignore streetfighter\train.py --algo dqn --resume latest --steps 50000 --buffer-size 50000 --threads 4 >> streetfighter\train_dqn.log 2>> streetfighter\train_dqn.log.err
+# done 2026-12-10 11:48 | sf2_showcase | .venv\Scripts\python.exe -u -W ignore streetfighter\showcase.py --episodes 3 >> streetfighter\showcase.log 2>> streetfighter\showcase.log.err
+# done 2026-12-10 11:49 | sf2_reel | .venv\Scripts\python.exe -u -W ignore streetfighter\battle_and_render.py --output reels/ppo_vs_dqn.mp4 >> streetfighter\reel.log 2>> streetfighter\reel.log.err
+# done 2026-12-10 12:04 | mario_ga | .venv-mario\Scripts\python.exe -u -W ignore mario_ga\train.py --generations 200 --population 20 --workers 6 --until_clear >> mario_ga\train.log 2>> mario_ga\train.log.err

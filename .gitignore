@@ -1,0 +1,65 @@
+# ---------- Python environments and caches ----------
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# ---------- editor / assistant ----------
+.claude/
+.vscode/
+
+# ---------- ROMs and anything derived from a game dump (never publish these) ----------
+rom/*
+!rom/README.md
+roms/*
+!roms/README.md
+**/integration/**/rom.*
+**/integration/**/*.state
+*.sfc
+*.smc
+*.nes
+*.gen
+*.bin
+*.sms
+*.gb
+*.gba
+*.z64
+*.n64
+# ROM archives: only ignore zips in the rom folders (handled above); trained models are ignored below
+track_mc1.npz
+
+# ---------- trained models, checkpoints, populations ----------
+models/
+models_dp/
+models_*/
+*.zip
+*.pt
+*.pth
+*.npy
+archive/
+
+# ---------- GIFs, videos, images produced by runs ----------
+*.gif
+*.mp4
+*.webm
+*.avi
+*.mov
+shots/
+gifs/
+gifs_*/
+reels/
+showcase/
+
+# ---------- logs and run output ----------
+*.log
+*.log.err
+*.out
+tb_logs/
+history.csv
+index.csv
+train_queue.log
+train_queue.out
+
+# ---------- the one GIF that is shown in the README ----------
+!docs/
+!docs/mario_ga_crowd.gif

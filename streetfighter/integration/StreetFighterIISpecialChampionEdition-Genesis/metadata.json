@@ -1,0 +1,7 @@
+{
+  "default_state": "Champion.Level1.RyuVsGuile",
+  "default_player_state": [
+    "Champion.Level1.RyuVsGuile",
+    "VS.RyuVsRyu"
+  ]
+}
